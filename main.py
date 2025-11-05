@@ -7,11 +7,11 @@ from sqlalchemy.orm import sessionmaker
 
 app = FastAPI()
 
-USERNAME = "root"        
+USERNAME = ""        
 PASSWORD = ""   
-HOST = "localhost"       
+HOST = ""       
 PORT = "3306"
-DATABASE = "api_usuarios"
+DATABASE = ""
 
 DATABASE_URL = f"mysql+pymysql://{USERNAME}:{PASSWORD}@{HOST}:{PORT}/{DATABASE}"
 
